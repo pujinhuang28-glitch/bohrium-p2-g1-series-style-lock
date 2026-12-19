@@ -1,0 +1,25 @@
+{
+  "case_id": "example-photocatalysis",
+  "title": "示例案例：光催化水分解系列图（自造）",
+  "output_contract": {
+    "figure_paths": {"type": "array"},
+    "style_config_path": {"type": "string"},
+    "asset_map_path": {"type": "string"},
+    "status": {"type": "string"},
+    "uncertainty": {"type": "array"}
+  },
+  "style_requirements": {
+    "palette": {"primary": "#0F766E", "secondary": "#2563EB", "accent": "#B45309"},
+    "font": "Arial",
+    "stroke_width": 2,
+    "rules": ["同类对象使用同一形状与描边；素材统一放入白底圆角瓦片。"]
+  },
+  "assets": [
+    {"id": "icon-catalyst", "file": "assets/icon-catalyst.svg", "object": "光催化剂颗粒", "required_count": 1},
+    {"id": "icon-water", "file": "assets/icon-water.svg", "object": "水分子", "required_count": 1}
+  ],
+  "figures": [
+    {"id": "fig1", "title": "图 1  光催化水分解示意"},
+    {"id": "fig2", "title": "图 2  产物示意（换肤）", "source_svg": "figures/ref_products.svg"}
+  ]
+}

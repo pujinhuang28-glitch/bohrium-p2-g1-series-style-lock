@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="240" viewBox="0 0 420 240" font-family="Times New Roman">
+  <!-- 示例图稿（自造，不是正式评测材料）：待换肤的产物示意 -->
+  <rect x="0" y="0" width="420" height="240" fill="#ffffff"/>
+  <rect x="30" y="30" width="140" height="90" rx="10" fill="#f2f2f2" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="300" cy="75" r="40" fill="#cc0000"/>
+  <path d="M 180 75 L 250 75" stroke="#333333" stroke-width="2"/>
+  <text x="30" y="160" font-size="16" fill="#333333">H2O</text>
+  <text x="270" y="160" font-size="16" fill="#333333">O2</text>
+  <text x="30" y="205" font-size="13" fill="#808080">Self-test reference: only restyle, keep all text and geometry</text>
+</svg>
